@@ -1,0 +1,8 @@
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }
+  .gallery__card { opacity: 1; }
+  .gallery__card:hover .gallery__flip, .gallery__card:focus-within .gallery__flip, .gallery__flip.gallery__flip--flipped { transform: none; }
+  .gallery__card:hover .gallery__face--back, .gallery__card:focus-within .gallery__face--back, .gallery__flip.gallery__flip--flipped .gallery__face--back { transform: none; z-index: 1; }
+  .gallery__card:hover .gallery__face--front, .gallery__card:focus-within .gallery__face--front, .gallery__flip.gallery__flip--flipped .gallery__face--front { visibility: hidden; }
+}

@@ -1,0 +1,7 @@
+@use "sass:math";
+@use "sass:color";
+@function rem($px) { @return math.div($px, 16px) * 1rem; }
+@function contrast($bg, $dark: #1d2a38, $light: #ffffff) {
+  @if color.channel($bg, "lightness", $space: hsl) > 45% { @return $dark; }
+  @return $light;
+}

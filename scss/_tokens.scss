@@ -1,0 +1,15 @@
+@use "functions" as f;
+$light: (bg: #f6f3ee, fg: #1d2a38, card: #ffffff, accent: #c98a2b, accent-fg: f.contrast(#c98a2b));
+$dark: (bg: #121a24, fg: #eaeef3, card: #1c2836, accent: #e0a64a);
+$radii: (radius: 14px);
+$breakpoints: (tablet: 800px, phone: 500px);
+:root {
+  @each $key, $value in $light { --#{$key}: #{$value}; }
+  @each $key, $value in $radii { --#{$key}: #{$value}; }
+  --dur: 0.5s;
+  --gap: 1.25rem;
+  --font: "Segoe UI", system-ui, sans-serif;
+}
+[data-theme="dark"] {
+  @each $key, $value in $dark { --#{$key}: #{$value}; }
+}

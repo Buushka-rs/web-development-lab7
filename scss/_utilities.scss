@@ -1,0 +1,6 @@
+@use "functions" as f;
+$spaces: (0: 0, 1: f.rem(4px), 2: f.rem(8px), 3: f.rem(16px));
+@each $key, $value in $spaces {
+  .u-mt-#{$key} { margin-top: $value; }
+  .u-p-#{$key} { padding: $value; }
+}
